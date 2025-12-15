@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FacebookFake.Api", "FacebookFake.Api\FacebookFake.Api.csproj", "{6C7BFACB-8476-43F3-AC9D-27872A7823AC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FacebookFack.Communication", "FacebookFack.Communication\FacebookFack.Communication.csproj", "{6254B538-F03C-429B-B5F9-CEBE82189735}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FacebookFack.Infrastruture", "FacebookFack.Infrastruture\FacebookFack.Infrastruture.csproj", "{FB5F593C-1133-4E30-AC9B-7FA949FDC82C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FacebookFack.Domain", "FacebookFack.Domain\FacebookFack.Domain.csproj", "{9C48869A-107A-4D0B-8519-0712EA723ED7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FacebookFack.Application", "FacebookFack.Application\FacebookFack.Application.csproj", "{8BADE285-6E13-4DBB-A935-F2ED42C6B923}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FacebookFack.Exception", "FacebookFack.Exception\FacebookFack.Exception.csproj", "{B8879416-C1DB-4A4D-AC6F-96F0868AB62A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6C7BFACB-8476-43F3-AC9D-27872A7823AC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C7BFACB-8476-43F3-AC9D-27872A7823AC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C7BFACB-8476-43F3-AC9D-27872A7823AC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C7BFACB-8476-43F3-AC9D-27872A7823AC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6254B538-F03C-429B-B5F9-CEBE82189735}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6254B538-F03C-429B-B5F9-CEBE82189735}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6254B538-F03C-429B-B5F9-CEBE82189735}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6254B538-F03C-429B-B5F9-CEBE82189735}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB5F593C-1133-4E30-AC9B-7FA949FDC82C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB5F593C-1133-4E30-AC9B-7FA949FDC82C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB5F593C-1133-4E30-AC9B-7FA949FDC82C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB5F593C-1133-4E30-AC9B-7FA949FDC82C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C48869A-107A-4D0B-8519-0712EA723ED7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C48869A-107A-4D0B-8519-0712EA723ED7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C48869A-107A-4D0B-8519-0712EA723ED7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C48869A-107A-4D0B-8519-0712EA723ED7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8BADE285-6E13-4DBB-A935-F2ED42C6B923}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BADE285-6E13-4DBB-A935-F2ED42C6B923}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BADE285-6E13-4DBB-A935-F2ED42C6B923}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BADE285-6E13-4DBB-A935-F2ED42C6B923}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8879416-C1DB-4A4D-AC6F-96F0868AB62A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8879416-C1DB-4A4D-AC6F-96F0868AB62A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8879416-C1DB-4A4D-AC6F-96F0868AB62A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8879416-C1DB-4A4D-AC6F-96F0868AB62A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E2667EAC-1D6F-49FF-A9F3-F04D3AF668AF}
+	EndGlobalSection
+EndGlobal
