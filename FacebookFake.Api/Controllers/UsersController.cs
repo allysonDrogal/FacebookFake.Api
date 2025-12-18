@@ -1,6 +1,26 @@
-﻿namespace FacebookFake.Api.Controllers
-{
-    public class UsersController
+﻿using FacebookFack.Application.useCase.Users.Register;
+using FacebookFack.Communication.Requests;
+using FacebookFack.Communication.Responses;
+using Microsoft.AspNetCore.Mvc;
+
+namespace FacebookFake.Api.Controllers;
+
+    [Route("api/[controller]")]
+    [ApiController]
+
+    public class UsersController : ControllerBase
     {
+        [HttpPost]
+        [ProducesResponseType(typeof(ResponseUsersJson), StatusCodes.Status201Created)]
+        [ProducesResponseType(typeof(ResponseErrorJson), StatusCodes.Status400BadRequest)]
+        public async Task<IActionResult> Register(
+            [FromServices] IRegisterUsersUseCase registerUsersUseCase,
+            [FromBody] RequestUsersJson request)
+        {
+
+            var response = await registerUsersUseCase.Execute(request);
+            return Created(string.Empty, response);
+
+        }
     }
-}
+
