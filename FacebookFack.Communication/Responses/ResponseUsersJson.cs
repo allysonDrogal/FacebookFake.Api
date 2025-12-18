@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace FacebookFack.Communication.Responses
+namespace FacebookFake.Communication.Responses
 {
     public class ResponseUsersJson
     {

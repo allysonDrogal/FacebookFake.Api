@@ -1,13 +1,20 @@
-﻿using FacebookFack.Communication.Requests;
-using FacebookFack.Communication.Responses;
-using FacebookFack.Domain.Entities;
-using FacebookFack.Infrastruture.DataAccess;
+﻿using FacebookFake.Communication.Requests;
+using FacebookFake.Communication.Responses;
+using FacebookFake.Domain.Entities;
+using FacebookFake.Domain.Repositories.Users;
 
 
-namespace FacebookFack.Application.useCase.Users.Register
+
+namespace FacebookFake.Application.useCase.Users.Register
 {
     public class RegisterUsersUseCase : IRegisterUsersUseCase
     {
+        private readonly IUsersRepository _repository;
+
+        public RegisterUsersUseCase(IUsersRepository repository)
+        {
+            _repository = repository;
+        }
         public async Task<ResponseUsersJson> Execute(RequestUsersJson request)
         {
             // 1. Validar a requisição
@@ -28,18 +35,10 @@ namespace FacebookFack.Application.useCase.Users.Register
             };
 
             // 3. Salvar no banco de dados
-            using var dbContext = new FacebookDbContext();
-            dbContext.Users.Add(user);
-            await dbContext.SaveChangesAsync();
+            _repository.Add(user);
 
             // 4. Retornar a resposta com os dados do usuário criado
-            return new ResponseUsersJson
-            {
-                Id = user.Id,
-                Name = user.Name,
-                Username = user.Username,
-                Email = user.Email
-            };
+            return new ResponseUsersJson();
         }
 
         private void Validate(RequestUsersJson request)

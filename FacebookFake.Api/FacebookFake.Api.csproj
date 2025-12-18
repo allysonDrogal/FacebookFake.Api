@@ -11,9 +11,14 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\FacebookFack.Application\FacebookFack.Application.csproj" />
-    <ProjectReference Include="..\FacebookFack.Communication\FacebookFack.Communication.csproj" />
-    <ProjectReference Include="..\FacebookFack.Exception\FacebookFack.Exception.csproj" />
+    <ProjectReference Include="..\FacebookFack.Application\FacebookFake.Application.csproj" />
+    <ProjectReference Include="..\FacebookFack.Domain\FacebookFake.Domain.csproj" />
+    <ProjectReference Include="..\FacebookFack.Exception\FacebookFake.Exception.csproj" />
+    <ProjectReference Include="..\FacebookFack.Infrastruture\FacebookFake.Infrastruture.csproj" />
+    <ProjectReference Include="..\FacebookFake.Infrastruture\FacebookFake.Infrastruture.csproj" />
+    <ProjectReference Include="..\FacebookFake.Application\FacebookFake.Application.csproj" />
+    <ProjectReference Include="..\FacebookFake.Communication\FacebookFake.Communication.csproj" />
+    <ProjectReference Include="..\FacebookFake.Exception\FacebookFake.Exception.csproj" />
   </ItemGroup>
 
 </Project>

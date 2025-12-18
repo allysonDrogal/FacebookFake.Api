@@ -1,5 +1,5 @@
 ﻿
-namespace FacebookFack.Domain.Entities
+namespace FacebookFake.Domain.Entities
 {
     public class Users
     {

@@ -1,10 +1,10 @@
 ﻿
-using FacebookFack.Domain.Entities;
+using FacebookFake.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 
-namespace FacebookFack.Infrastruture.DataAccess;
+namespace FacebookFake.Infrastruture.DataAccess;
 
-public class FacebookDbContext : DbContext
+internal class FacebookDbContext : DbContext
 {
     public DbSet<Users> Users { get; set; }
 

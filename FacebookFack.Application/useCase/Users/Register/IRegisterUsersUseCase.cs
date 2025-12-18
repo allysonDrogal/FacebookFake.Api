@@ -1,7 +1,7 @@
-﻿using FacebookFack.Communication.Requests;
-using FacebookFack.Communication.Responses;
+﻿using FacebookFake.Communication.Requests;
+using FacebookFake.Communication.Responses;
 
-namespace FacebookFack.Application.useCase.Users.Register;
+namespace FacebookFake.Application.useCase.Users.Register;
 
 public interface IRegisterUsersUseCase
 {

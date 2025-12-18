@@ -1,6 +1,6 @@
-﻿using FacebookFack.Application.useCase.Users.Register;
-using FacebookFack.Communication.Requests;
-using FacebookFack.Communication.Responses;
+﻿using FacebookFake.Application.useCase.Users.Register;
+using FacebookFake.Communication.Requests;
+using FacebookFake.Communication.Responses;
 using Microsoft.AspNetCore.Mvc;
 
 namespace FacebookFake.Api.Controllers;

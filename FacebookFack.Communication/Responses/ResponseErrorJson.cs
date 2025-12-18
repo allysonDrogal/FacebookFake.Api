@@ -1,5 +1,5 @@
 ﻿
-namespace FacebookFack.Communication.Responses
+namespace FacebookFake.Communication.Responses
 {
     public class ResponseErrorJson
     {

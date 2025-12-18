@@ -1,5 +1,5 @@
 ﻿
-namespace FacebookFack.Communication.Requests
+namespace FacebookFake.Communication.Requests
 {
     public class RequestUsersJson
     {

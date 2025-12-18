@@ -7,11 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\FacebookFack.Domain\FacebookFack.Domain.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="DataAccess\Repository\" />
+    <ProjectReference Include="..\FacebookFack.Domain\FacebookFake.Domain.csproj" />
   </ItemGroup>
 
   <ItemGroup>
